@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "star-fox-adventures-gamecube-toolkit",
+  "name": "Star Fox Adventures Co-op Kit",
+  "system": "GameCube",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore with staff combat",
+  "requirements": "Star Fox Adventures USA v1.0 ROM, GameCube emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/star-fox-adventures-gamecube-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
